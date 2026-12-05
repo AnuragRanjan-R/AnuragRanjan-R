@@ -39,16 +39,36 @@
 
 
 
-### stack
+### languages & tools
 
-<samp>typescript · python · javascript · next.js · react · tailwind · fastapi · django rest · node/express · langchain · chromadb · openai · pytorch · prisma · sqlalchemy · mongodb · docker </samp>
+<div align="center">
+
+<samp>languages</samp>
+<br/>
+<img src="https://skillicons.dev/icons?i=ts,py,js,html,css&theme=dark" height="40" />
+
+<br/><br/>
+
+<samp>frontend · backend</samp>
+<br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,fastapi,django,nodejs,express&theme=dark" height="40" />
+
+<br/><br/>
+
+<samp>ai · data · infra</samp>
+<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,mongodb,prisma,sqlite,docker,vercel,git&theme=dark" height="40" />
+
+<br/>
+<samp>langchain · chromadb · openai · groq · sqlalchemy</samp>
+
+</div>
 
 ### stats
 
 <div align="center">
 
 <img src="https://github-readme-stats-fast.vercel.app/api?username=AnuragRanjan-R&show_icons=true&hide_border=true&bg_color=00000000&title_color=3fb950&icon_color=3fb950&text_color=8b949e&count_private=true" height="165" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AnuragRanjan-R&layout=compact&hide_border=true&bg_color=00000000&title_color=3fb950&text_color=8b949e&langs_count=8" height="165" />
 
 <br/>
 
