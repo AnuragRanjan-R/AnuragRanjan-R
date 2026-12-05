@@ -68,7 +68,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats-fast.vercel.app/api?username=AnuragRanjan-R&show_icons=true&hide_border=true&bg_color=00000000&title_color=3fb950&icon_color=3fb950&text_color=8b949e&count_private=true" height="165" />
+<img src="https://github-readme-stats-fast.vercel.app/api?username=AnuragRanjan-R&show_icons=true&hide_border=true&bg_color=00000000&title_color=3fb950&icon_color=3fb950&text_color=8b949e&count_private=true&hide_rank=true" height="165" />
 
 <br/>
 
